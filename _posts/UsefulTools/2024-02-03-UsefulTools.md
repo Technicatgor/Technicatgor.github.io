@@ -125,6 +125,7 @@ image:
 | [Burp Suite Community](https://portswigger.net/burp/communitydownload) | Web security testing toolkit |
 | [GoWAF](https://github.com/securityWike/Gowaf) | Open source WAF with AI-powered threat detection |
 | [Snyk Agent Scan](https://github.com/snyk/agent-scan) | Scan AI agent skills and MCP servers for prompt injection, malicious code, secret exposure, and supply chain risks |
+| [gguf-radar](https://github.com/Root0ne/gguf-radar) | Scan GGUF model files for hidden malware and poisoned chat templates without running them, and rebuild clean copies |
 
 ---
 
