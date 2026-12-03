@@ -78,6 +78,7 @@ image:
 | [Dockge](https://github.com/louislam/dockge) | Beautiful, easy self-hosted docker compose.yaml manager |
 | [Portainer](https://github.com/portainer/portainer) | Simple management UI for Docker and Kubernetes |
 | [Dashy](https://github.com/Lissy93/dashy) | Beautiful, feature-rich self-hosted dashboard for your homelab |
+| [Kiri](https://github.com/libracoder/kiri) | Small, fast container runtime for macOS, Windows and Linux with a free Ngrok alternative |
 
 ---
 
