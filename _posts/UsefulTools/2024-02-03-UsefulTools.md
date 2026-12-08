@@ -27,6 +27,8 @@ image:
 | [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 165 validated skills + 100+ scientific databases (biology, chemistry, medicine) — turns any AI agent into an AI Scientist |
 | [i-have-adhd](https://github.com/ayghri/i-have-adhd) | Stop your coding agent burying the answer — ADHD-friendly, action-first output |
 | [last30days](https://github.com/mvanhorn/last30days-skill) | Research any topic across Reddit, X, YouTube, HN, Polymarket and the web, then synthesize a grounded summary |
+| [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | AI skill that provides design intelligence for building professional UI/UX across multiple platforms |
+| [Three.js Skills](https://github.com/cesartevisual/threejs-skills) | 24 Three.js agent skills for Claude Code, Cursor and Codex — 3D websites with R3F, WebGPU, shaders and production workflows |
 
 ---
 
@@ -127,6 +129,7 @@ image:
 | [GoWAF](https://github.com/securityWike/Gowaf) | Open source WAF with AI-powered threat detection |
 | [Snyk Agent Scan](https://github.com/snyk/agent-scan) | Scan AI agent skills and MCP servers for prompt injection, malicious code, secret exposure, and supply chain risks |
 | [gguf-radar](https://github.com/Root0ne/gguf-radar) | Scan GGUF model files for hidden malware and poisoned chat templates without running them, and rebuild clean copies |
+| [SkillSpector](https://github.com/NVIDIA/SkillSpector) | NVIDIA's security scanner for AI agent skills — detect prompt injection, data exfiltration and supply-chain risks before install |
 
 ---
 
