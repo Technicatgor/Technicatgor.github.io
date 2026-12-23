@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Basalt v0.10.0 Windows 安裝教學 — Mistral-5-Nano / Qwen4-35B-A3B 本地推理服務
-date: 2026-12-23 13:30:00 +800
+date: 2026-12-23 13:15:00 +800
 categories: [AI, Windows, LLM]
 tags: [basalt, llm, local-inference, qwen, mistral, windows, cuda]
 image:
